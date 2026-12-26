@@ -1,5 +1,24 @@
 [
   {
+    "id": "valorant-scrims-premier-teams-hub-reddit-22",
+    "title": "r/cpp High Performance Systems",
+    "platform": "Reddit",
+    "category": "Systems Programming",
+    "memberCount": "310,000+ members",
+    "description": "Discussions on modern C++ (C++17/20/23), memory models, template metaprogramming, and graphics pipelines.",
+    "joinUrl": "https://www.reddit.com/r/cpp/",
+    "tags": [
+      "cpp",
+      "systems",
+      "performance",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-26"
+  },
+  {
     "id": "valorant-scrims-premier-teams-hub-discord-21",
     "title": "TypeScript Community Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-22"
   },
   {
@@ -1062,24 +1081,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "valorant-scrims-premier-teams-hub-reddit-22",
-    "title": "r/cpp High Performance Systems",
-    "platform": "Reddit",
-    "category": "Systems Programming",
-    "memberCount": "310,000+ members",
-    "description": "Discussions on modern C++ (C++17/20/23), memory models, template metaprogramming, and graphics pipelines.",
-    "joinUrl": "https://www.reddit.com/r/cpp/",
-    "tags": [
-      "cpp",
-      "systems",
-      "performance",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "valorant-scrims-premier-teams-hub-reddit-23",
