@@ -1,5 +1,24 @@
 [
   {
+    "id": "valorant-scrims-premier-teams-hub-discord-24",
+    "title": "Devcord Web Developers",
+    "platform": "Discord",
+    "category": "Web Development",
+    "memberCount": "48,000+ members",
+    "description": "Friendly web development and programming community covering modern web stacks, design, and career growth.",
+    "joinUrl": "https://discord.gg/devcord",
+    "tags": [
+      "webdev",
+      "discord",
+      "fullstack",
+      "design"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-29"
+  },
+  {
     "id": "valorant-scrims-premier-teams-hub-reddit-23",
     "title": "r/webdev Builders Hub",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-28"
   },
   {
@@ -1100,24 +1119,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "valorant-scrims-premier-teams-hub-discord-24",
-    "title": "Devcord Web Developers",
-    "platform": "Discord",
-    "category": "Web Development",
-    "memberCount": "48,000+ members",
-    "description": "Friendly web development and programming community covering modern web stacks, design, and career growth.",
-    "joinUrl": "https://discord.gg/devcord",
-    "tags": [
-      "webdev",
-      "discord",
-      "fullstack",
-      "design"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "valorant-scrims-premier-teams-hub-discord-25",
