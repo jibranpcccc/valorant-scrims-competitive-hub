@@ -1,5 +1,24 @@
 [
   {
+    "id": "valorant-scrims-premier-teams-hub-discord-26",
+    "title": "Vue Land Community Discord",
+    "platform": "Discord",
+    "category": "Frontend Engineering",
+    "memberCount": "85,000+ members",
+    "description": "The official Discord community for Vue.js, Nuxt, Vite, Pinia, and frontend ecosystem tools.",
+    "joinUrl": "https://discord.gg/vue",
+    "tags": [
+      "vue",
+      "nuxt",
+      "frontend",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "valorant-scrims-premier-teams-hub-discord-25",
     "title": "Next.js Developers Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1138,24 +1157,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "valorant-scrims-premier-teams-hub-discord-26",
-    "title": "Vue Land Community Discord",
-    "platform": "Discord",
-    "category": "Frontend Engineering",
-    "memberCount": "85,000+ members",
-    "description": "The official Discord community for Vue.js, Nuxt, Vite, Pinia, and frontend ecosystem tools.",
-    "joinUrl": "https://discord.gg/vue",
-    "tags": [
-      "vue",
-      "nuxt",
-      "frontend",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "valorant-scrims-premier-teams-hub-discord-27",
